@@ -16,6 +16,8 @@ The respiration monitor system consists of three main components:
 - Battery: Rechargeable lithium battery for extended operation
 - Wireless Module: Bluetooth Low Energy (BLE) for secure communication
 - Alert System: LED indicators and vibration motor for immediate alerts
+ 
+<img width="1253" height="531" alt="image" src="https://github.com/user-attachments/assets/adfb7f89-fb57-4490-b274-00a7b4434d6a" />
 
 ### Physical Constraints
 - Size: Must fit within mask constraints without affecting breathability
@@ -39,6 +41,8 @@ The respiration monitor system consists of three main components:
 - Data Logging: Historical data storage and visualization
 - Settings: Customizable thresholds and preferences
 
+<img width="893" height="627" alt="image" src="https://github.com/user-attachments/assets/b6518dce-9833-4d85-8009-906f535d0d34" />
+
 ## Communication Protocol
 
 ### Data Transmission
@@ -60,6 +64,8 @@ The respiration monitor system consists of three main components:
 1. Visual: Vibraation and sound indicators on device, app notifications
 2. Haptic: Vibration alerts on device and phone
 3. Audio: Configurable sound alerts on mobile app
+
+<img width="1326" height="547" alt="image" src="https://github.com/user-attachments/assets/a7f67634-faf0-4f4f-8b0d-fc5112ea98d0" />
 
 ## Power Management
 
