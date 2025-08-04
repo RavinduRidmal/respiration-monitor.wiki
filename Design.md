@@ -76,10 +76,7 @@ The respiration monitor system consists of three main components:
 - Battery Monitoring: Real-time power level tracking
 
 ### Expected Performance
-- Continuous Operation: 8-12 hours on single charge
-- Standby Time: 24-48 hours
-- Charging: USB-C charging port with 2-hour charge time
-
+To-Do
 ## Security Considerations
 
 ### Data Protection
