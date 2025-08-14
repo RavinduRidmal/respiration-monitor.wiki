@@ -11,7 +11,8 @@ The respiration monitor system consists of three main components:
 ## Hardware Design
 
 ### Core Components
-- CO<sub>2</sub> Sensor: High-precision sensor capable of ≥1Hz sampling rate
+- CO<sub>2</sub> Sensor: High-precision sensor.
+- Humidity Sensor: SHT41 humidity sensor with high frequency sampling rate.
 - Microcontroller: Low-power MCU for data processing and wireless communication
 - Battery: Rechargeable lithium battery for extended operation
 - Wireless Module: Bluetooth Low Energy (BLE) for secure communication
@@ -23,13 +24,14 @@ The respiration monitor system consists of three main components:
 - Size: Must fit within mask constraints without affecting breathability
 - Weight: Lightweight design to ensure user comfort
 - Mounting: Secure attachment mechanism that doesn't compromise mask seal
-- Sensor safety: Most sensors get damaged in high humidity environements due to condensation. So, hydrophobic PTFE membrane is used to protect the sensor surface from humidity.
+- Sensor safety: Most sensors get damaged in high-humidity environments due to condensation. So, ha ydrophobic PTFE membrane is used to protect the sensor surfaces from humidity.
 
 ## Software Design
 
 ### Embedded Firmware
 - Data Acquisition: Continuous CO<sub>2</sub> level monitoring
 - Signal Processing: Real-time calculation of respiration patterns
+- Frequency pattern recognition.
 - Alert Logic: Threshold-based detection of abnormal conditions
 - Communication Protocol: Secure BLE data transmission
 - Power Management: Sleep modes and power optimization
@@ -72,7 +74,7 @@ The respiration monitor system consists of three main components:
 ### Battery Life Optimization
 - Sleep Modes: MCU enters low-power states between measurements
 - Dynamic Sampling: Adjust sampling rate based on detected patterns
-- BLE Optimization: Connection interval management
+- BLE Optimisation: Connection interval management
 - Battery Monitoring: Real-time power level tracking
 
 ### Expected Performance
@@ -80,6 +82,7 @@ To-Do
 ## Security Considerations
 
 ### Data Protection
+Not implemented or available features.
 - Encryption: AES-256 encryption for all transmitted data
 - Authentication: Device pairing and authentication protocols
 - Privacy: Local data processing where possible
