@@ -43,7 +43,10 @@ The respiration monitor system consists of three main components:
 - Data Logging: Historical data storage and visualization
 - Settings: Customizable thresholds and preferences
 
-<img width="907" height="631" alt="image" src="https://github.com/user-attachments/assets/19a2413a-63b9-45c5-853b-8ea00aa9c2df" />
+![StateDiagramEmbeddedDevice](https://github.com/user-attachments/assets/19a2413a-63b9-45c5-853b-8ea00aa9c2df)
+
+![StateDiagramMobileApp](https://github.com/user-attachments/assets/57ad2945-0523-4903-a454-cce93e540863)
+
 
 ## Communication Protocol
 
