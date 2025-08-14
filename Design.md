@@ -17,8 +17,8 @@ The respiration monitor system consists of three main components:
 - Battery: Rechargeable lithium battery for extended operation
 - Wireless Module: Bluetooth Low Energy (BLE) for secure communication
 - Alert System: LED indicators and vibration motor for immediate alerts
- 
-<img width="1253" height="531" alt="image" src="https://github.com/user-attachments/assets/adfb7f89-fb57-4490-b274-00a7b4434d6a" />
+
+<img width="1244" height="564" alt="image" src="https://github.com/user-attachments/assets/e73b7049-794a-42cc-8176-b4e257dbb5df" />
 
 ### Physical Constraints
 - Size: Must fit within mask constraints without affecting breathability
@@ -43,7 +43,7 @@ The respiration monitor system consists of three main components:
 - Data Logging: Historical data storage and visualization
 - Settings: Customizable thresholds and preferences
 
-<img width="893" height="627" alt="image" src="https://github.com/user-attachments/assets/b6518dce-9833-4d85-8009-906f535d0d34" />
+<img width="907" height="631" alt="image" src="https://github.com/user-attachments/assets/19a2413a-63b9-45c5-853b-8ea00aa9c2df" />
 
 ## Communication Protocol
 
@@ -63,11 +63,11 @@ The respiration monitor system consists of three main components:
 - Critical: CO<sub>2</sub> > 5000 ppm
 
 ### Alert Types
-1. Visual: Vibraation and sound indicators on device, app notifications
-2. Haptic: Vibration alerts on device and phone
-3. Audio: Configurable sound alerts on mobile app
+1. Visual: app notifications
+2. Haptic: Vibration alerts on phone
+3. Audio: Configurable sound alerts on mobile app and the device
 
-<img width="1326" height="547" alt="image" src="https://github.com/user-attachments/assets/a7f67634-faf0-4f4f-8b0d-fc5112ea98d0" />
+<img width="1307" height="554" alt="image" src="https://github.com/user-attachments/assets/9de68026-f7e7-4d9f-8bfd-1d02a8b6cde9" />
 
 ## Power Management
 
@@ -89,5 +89,6 @@ Not implemented or available features.
 - Compliance: HIPAA-compliant data handling
 
 ### Network Security
+NOt sure whether these featue will be implemented.
 - Data Integrity: Checksums and validation
 - Access Control: User authentication on mobile app
