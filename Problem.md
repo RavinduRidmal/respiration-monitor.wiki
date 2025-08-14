@@ -17,21 +17,24 @@ Extended mask usage can lead to increased concentration of CO<sub>2</sub> levels
 3. Impaired cognitive function
 4. Confusion and disorientation
 
-In high-labor environments, workers can experience severe outcomes such as fainting from high CO<sub>2</sub> concentration, which may cause additional health risks in dangerous environments.
+In high-labour environments, workers can experience severe outcomes such as fainting from high CO<sub>2</sub> concentration, which may cause additional health risks in dangerous environments.
+
+Apart from that, breathing air which has low humidity for extended periods causes dehydration in humans.  
 
 ## Proposed Solution
 
 A smart monitoring device that can:
 
 1. Monitor CO<sub>2</sub> levels and respiratory patterns in real-time
-2. Provide real-time notifications for abnormal respiratory rate, hypoventilation, or prolonged expiration situations
+2. Provide real-time notifications for abnormal respiratory rate, hypoventilation, prolonged expiration situations, or low hydration levels in breathing in air
 3. Detect fatigue or respiratory distress through rapid or shallow breathing patterns
 4. Record data for medical analysis and diagnostic purposes by healthcare experts
 
 ## Target Applications
 
 ### Primary Use Cases
-- Identifying CO<sub>2</sub> retention in masks and abnormal breathing patterns thorugh out the people who wear masks in different professions.
+- Identifying CO<sub>2</sub> retention in masks and abnormal breathing patterns in people who wear masks in different professions.
 
 ### Secondary Applications
 - Respiratory pattern history of the people who use masks can be provided for healthcare providers in an emergency.
+- Identifying too dry air that is not suitable for breathing.
